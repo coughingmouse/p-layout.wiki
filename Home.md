@@ -6,7 +6,7 @@ Welcome to the p-layout wiki!
 
 I thought it might be for the greater good. I'm the type of person who really would harvest from a healthy person to safe five dying people, if greater good is guaranteed. To say a little more seriously, there are two reasons: to promote the concept of a better home row (which doesn't necessarily need to be on a key) and to introduce the consideration of intuitiveness when making a layout.
 
-I first swapped the positions of P, ;, and '. It would make the layout more intuitive and ergonomic, while minimally changing UX. That's the minimalistic p layout (which I did not upload). Why not also make the layout of all the special keys more intuitive as well? Their positions are probably not engraved hard enough to the general public and even a lot of programmers, so they could probably be modified more heavily. So that's what I did; that's the international version.
+I first swapped the positions of P, ;, and '. It would make the layout more intuitive and ergonomic, while minimally changing UX. That's the minimalistic p layout. Why not also make the layout of all the special keys more intuitive as well? Their positions are probably not engraved hard enough to the general public and even a lot of programmers, so they could probably be modified more heavily. So that's what I did; that's the international version.
 
 Then I came to imagine that the possibly endless circulation of both of:
 
@@ -46,7 +46,7 @@ I haven't got all day. I made what I thought was most needed first, to demonstra
 
 * Why so conservative?
 
-If no one is likely to use it in the most optimistic possible scenerio, its utility is low. To make it usable by the most people, I had to make very conservative decisions.
+If no one is likely to use it even in the most optimistic possible scenerio, it has little utility. To make it usable by the most people, I had to make very conservative decisions.
 
 * I don't think your home row works well.
 
